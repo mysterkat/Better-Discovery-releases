@@ -1,0 +1,2 @@
+# better-discovery-releases
+releases
